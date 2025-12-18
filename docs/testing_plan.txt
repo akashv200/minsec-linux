@@ -1,0 +1,25 @@
+Testing Plan - Phase 0 Completion
+==================================
+
+Once build completes, will test:
+
+1. Boot Test
+   - QEMU boot to login prompt
+   - Time from start to prompt
+   - Screenshot of boot messages
+
+2. Baseline Metrics
+   - Boot time (seconds)
+   - RAM usage at idle (MB)
+   - Disk footprint (MB)
+   - Kernel size (MB)
+
+3. Basic Functionality
+   - Login as root
+   - Run basic commands (ls, ps, free, df)
+   - Test networking (ip addr, ping)
+   - Verify dropbear SSH
+
+4. Comparison Data
+   - Document vs Ubuntu Server minimal
+   - Document vs Alpine Linux
