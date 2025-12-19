@@ -76911,3 +76911,322 @@ arch/x86/lib/retpoline.o: warning: objtool: .altinstr_replacement: unexpected en
   AR      drivers/thermal/intel/built-in.a
   AR      drivers/thermal/tegra/built-in.a
   CC      drivers/thermal/thermal_core.o
+[7m>>> linux 6.1.44 Building[27m
+GIT_DIR=. PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" PKG_CONFIG="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib/pkgconfig:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/share/pkgconfig" BR_BINARIES_DIR=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images KCFLAGS=-Wno-attribute-alias /usr/bin/make  HOSTCC="/usr/bin/gcc -O2 -isystem /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/include -L/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib -Wl,-rpath,/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib" ARCH=x86_64 INSTALL_MOD_PATH=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target CROSS_COMPILE="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44 all
+  SYNC    include/config/auto.conf
+  DESCEND objtool
+  CALL    scripts/checksyscalls.sh
+  CC      drivers/thermal/thermal_core.o
+  CC      drivers/thermal/thermal_sysfs.o
+  CC      drivers/thermal/thermal_helpers.o
+  CC      drivers/cpufreq/cpufreq.o
+  CC      drivers/thermal/thermal_hwmon.o
+  CC      drivers/thermal/gov_step_wise.o
+  CC      drivers/thermal/gov_user_space.o
+  AR      drivers/thermal/built-in.a
+  CC      drivers/cpuidle/governors/ladder.o
+  CC      drivers/cpufreq/freq_table.o
+  AR      drivers/cpuidle/governors/built-in.a
+  CC      drivers/cpuidle/cpuidle.o
+  CC      drivers/cpufreq/cpufreq_performance.o
+  CC      drivers/cpufreq/cpufreq_governor_attr_set.o
+  CC      drivers/cpuidle/driver.o
+  CC      drivers/cpufreq/intel_pstate.o
+  CC      drivers/cpuidle/governor.o
+  CC      drivers/cpuidle/sysfs.o
+  CC      drivers/cpuidle/poll_state.o
+  CC      drivers/cpuidle/cpuidle-haltpoll.o
+  AR      drivers/cpufreq/built-in.a
+  AR      drivers/mmc/built-in.a
+  AR      drivers/ufs/built-in.a
+  AR      drivers/firmware/arm_ffa/built-in.a
+  AR      drivers/firmware/arm_scmi/built-in.a
+  AR      drivers/firmware/broadcom/built-in.a
+  AR      drivers/firmware/cirrus/built-in.a
+  AR      drivers/firmware/meson/built-in.a
+  AR      drivers/firmware/efi/built-in.a
+  AR      drivers/firmware/imx/built-in.a
+  AR      drivers/firmware/psci/built-in.a
+  AR      drivers/firmware/smccc/built-in.a
+  AR      drivers/firmware/tegra/built-in.a
+  AR      drivers/firmware/xilinx/built-in.a
+  CC      drivers/firmware/dmi_scan.o
+  AR      drivers/cpuidle/built-in.a
+  CC      drivers/firmware/dmi-id.o
+  CC      drivers/firmware/memmap.o
+  AR      drivers/crypto/xilinx/built-in.a
+  AR      drivers/crypto/hisilicon/built-in.a
+  AR      drivers/crypto/keembay/built-in.a
+  AR      drivers/crypto/built-in.a
+  AR      drivers/firmware/built-in.a
+  CC      drivers/clocksource/acpi_pm.o
+  CC      drivers/hid/usbhid/hid-core.o
+  CC      drivers/clocksource/i8253.o
+  AR      drivers/clocksource/built-in.a
+  AR      drivers/platform/x86/amd/built-in.a
+  AR      drivers/platform/x86/intel/built-in.a
+  AR      drivers/platform/x86/built-in.a
+  AR      drivers/platform/surface/built-in.a
+  AR      drivers/platform/built-in.a
+  CC      drivers/hid/hid-core.o
+  AR      drivers/hid/usbhid/built-in.a
+  CC      drivers/mailbox/mailbox.o
+  CC      drivers/mailbox/pcc.o
+  AR      drivers/mailbox/built-in.a
+  CC      drivers/hid/hid-input.o
+  AR      drivers/perf/built-in.a
+  CC      drivers/hid/hid-quirks.o
+  CC      drivers/hid/hid-generic.o
+  CC      drivers/hid/hid-a4tech.o
+  CC      drivers/hid/hid-belkin.o
+  CC      drivers/hid/hid-cherry.o
+  CC      drivers/hid/hid-chicony.o
+  AR      drivers/hwtracing/intel_th/built-in.a
+  AR      drivers/android/built-in.a
+  CC      drivers/hid/hid-cypress.o
+  CC      drivers/hid/hid-ezkey.o
+  CC      drivers/hid/hid-ite.o
+  CC      drivers/hid/hid-kensington.o
+  CC      drivers/hid/hid-microsoft.o
+  CC      drivers/hid/hid-monterey.o
+  CC      drivers/hid/hid-redragon.o
+  AR      drivers/hid/built-in.a
+  AR      drivers/built-in.a
+  AR      built-in.a
+  AR      vmlinux.a
+  LD      vmlinux.o
+  OBJCOPY modules.builtin.modinfo
+  GEN     modules.builtin
+  MODPOST Module.symvers
+  CC      .vmlinux.export.o
+  CC [M]  drivers/char/hw_random/amd-rng.mod.o
+  UPD     include/generated/utsversion.h
+  CC      init/version-timestamp.o
+  LD      .tmp_vmlinux.kallsyms1
+  CC [M]  drivers/char/hw_random/intel-rng.mod.o
+  CC [M]  drivers/char/hw_random/rng-core.mod.o
+  CC [M]  drivers/char/hw_random/via-rng.mod.o
+  CC [M]  drivers/char/hw_random/virtio-rng.mod.o
+  CC [M]  drivers/thermal/intel/x86_pkg_temp_thermal.mod.o
+  LD [M]  drivers/char/hw_random/amd-rng.ko
+  LD [M]  drivers/char/hw_random/intel-rng.ko
+  LD [M]  drivers/char/hw_random/rng-core.ko
+  LD [M]  drivers/char/hw_random/via-rng.ko
+  LD [M]  drivers/char/hw_random/virtio-rng.ko
+  LD [M]  drivers/thermal/intel/x86_pkg_temp_thermal.ko
+  NM      .tmp_vmlinux.kallsyms1.syms
+  KSYMS   .tmp_vmlinux.kallsyms1.S
+  AS      .tmp_vmlinux.kallsyms1.S
+  LD      .tmp_vmlinux.kallsyms2
+  NM      .tmp_vmlinux.kallsyms2.syms
+  KSYMS   .tmp_vmlinux.kallsyms2.S
+  AS      .tmp_vmlinux.kallsyms2.S
+  LD      vmlinux
+  NM      System.map
+  SORTTAB vmlinux
+  CC      arch/x86/boot/a20.o
+  AS      arch/x86/boot/bioscall.o
+  CC      arch/x86/boot/cmdline.o
+  AS      arch/x86/boot/copy.o
+  HOSTCC  arch/x86/boot/mkcpustr
+  CC      arch/x86/boot/cpuflags.o
+  CC      arch/x86/boot/cpucheck.o
+  CC      arch/x86/boot/early_serial_console.o
+  CC      arch/x86/boot/edd.o
+  CC      arch/x86/boot/main.o
+  LDS     arch/x86/boot/compressed/vmlinux.lds
+  CC      arch/x86/boot/memory.o
+  AS      arch/x86/boot/compressed/kernel_info.o
+  AS      arch/x86/boot/compressed/head_64.o
+  VOFFSET arch/x86/boot/compressed/../voffset.h
+  CC      arch/x86/boot/pm.o
+  CC      arch/x86/boot/compressed/string.o
+  CC      arch/x86/boot/compressed/cmdline.o
+  CC      arch/x86/boot/compressed/error.o
+  OBJCOPY arch/x86/boot/compressed/vmlinux.bin
+  RELOCS  arch/x86/boot/compressed/vmlinux.relocs
+  HOSTCC  arch/x86/boot/compressed/mkpiggy
+  AS      arch/x86/boot/pmjump.o
+  CC      arch/x86/boot/printf.o
+  CC      arch/x86/boot/compressed/cpuflags.o
+  CC      arch/x86/boot/compressed/early_serial_console.o
+  CC      arch/x86/boot/compressed/kaslr.o
+  CC      arch/x86/boot/regs.o
+  CC      arch/x86/boot/compressed/ident_map_64.o
+  CC      arch/x86/boot/string.o
+  CC      arch/x86/boot/tty.o
+  CC      arch/x86/boot/video.o
+  CC      arch/x86/boot/compressed/idt_64.o
+  CC      arch/x86/boot/video-mode.o
+  CC      arch/x86/boot/version.o
+  AS      arch/x86/boot/compressed/idt_handlers_64.o
+  AS      arch/x86/boot/compressed/mem_encrypt.o
+  CC      arch/x86/boot/compressed/pgtable_64.o
+  CC      arch/x86/boot/video-vga.o
+  CC      arch/x86/boot/video-vesa.o
+  CC      arch/x86/boot/video-bios.o
+  CC      arch/x86/boot/compressed/acpi.o
+  HOSTCC  arch/x86/boot/tools/build
+  CC      arch/x86/boot/compressed/misc.o
+  GZIP    arch/x86/boot/compressed/vmlinux.bin.gz
+  CPUSTR  arch/x86/boot/cpustr.h
+  CC      arch/x86/boot/cpu.o
+  MKPIGGY arch/x86/boot/compressed/piggy.S
+  AS      arch/x86/boot/compressed/piggy.o
+  LD      arch/x86/boot/compressed/vmlinux
+  ZOFFSET arch/x86/boot/zoffset.h
+  OBJCOPY arch/x86/boot/vmlinux.bin
+  AS      arch/x86/boot/header.o
+  LD      arch/x86/boot/setup.elf
+  OBJCOPY arch/x86/boot/setup.bin
+  BUILD   arch/x86/boot/bzImage
+Kernel: arch/x86/boot/bzImage is ready  (#1)
+GIT_DIR=. PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" PKG_CONFIG="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/pkg-config" PKG_CONFIG_SYSROOT_DIR="/" PKG_CONFIG_ALLOW_SYSTEM_CFLAGS=1 PKG_CONFIG_ALLOW_SYSTEM_LIBS=1 PKG_CONFIG_LIBDIR="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib/pkgconfig:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/share/pkgconfig" BR_BINARIES_DIR=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images KCFLAGS=-Wno-attribute-alias /usr/bin/make  HOSTCC="/usr/bin/gcc -O2 -isystem /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/include -L/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib -Wl,-rpath,/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib" ARCH=x86_64 INSTALL_MOD_PATH=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target CROSS_COMPILE="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44 bzImage
+  DESCEND objtool
+  CALL    scripts/checksyscalls.sh
+  MODPOST vmlinux.symvers
+Kernel: arch/x86/boot/bzImage is ready  (#1)
+[7m>>> linux 6.1.44 Installing to target[27m
+# Install modules and remove symbolic links pointing to build
+# directories, not relevant on the target
+make[1]: Entering directory '/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44'
+make[1]: warning: -j1 forced in submake: resetting jobserver mode.
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/amd-rng.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/amd-rng.ko
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/intel-rng.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/intel-rng.ko
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/rng-core.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/rng-core.ko
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/via-rng.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/via-rng.ko
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/virtio-rng.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/char/hw_random/virtio-rng.ko
+  INSTALL /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/thermal/intel/x86_pkg_temp_thermal.ko
+  STRIP   /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44/kernel/drivers/thermal/intel/x86_pkg_temp_thermal.ko
+  DEPMOD  /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/6.1.44
+make[1]: Leaving directory '/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44'
+# Installing dtc (device tree compiler) as host tool, if selected
+if grep -q "CONFIG_DTC=y" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44/.config; then /usr/bin/install -D -m 0755 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44/scripts/dtc/dtc /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/linux-dtc ; ln -sf linux-dtc /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/dtc; fi
+[7m>>> linux 6.1.44 Installing to images directory[27m
+/usr/bin/install -m 0644 -D /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44/arch/x86/boot/bzImage /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/bzImage
+[7m>>>   Finalizing host directory[27m
+[7m>>>   Finalizing target directory[27m
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/etc/meson
+sed -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CFLAGS@%g" -e "s%@TARGET_LDFLAGS@%@PKG_TARGET_LDFLAGS@%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'@PKG_TARGET_CXXFLAGS@%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'@PKG_TARGET_FCFLAGS@%g"         -e "s%@TARGET_CC@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-gcc%g" -e "s%@TARGET_CXX@%/bin/false%g" -e "s%@TARGET_AR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-strip%g" -e "s%@TARGET_ARCH@%x86_64%g" -e "s%@TARGET_CPU@%%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%%g" -e "s%@TARGET_CFLAGS@%%g" -e "s%@TARGET_LDFLAGS@%%g" -e "s%@TARGET_CXXFLAGS@%%g" -e "s%@BR2_CMAKE@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host%g" -e "s%@STAGING_DIR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/x86_64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/support/misc/cross-compilation.conf.in > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/etc/meson/cross-compilation.conf.in
+sed         -e "s%@TARGET_CC@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-gcc%g" -e "s%@TARGET_CXX@%/bin/false%g" -e "s%@TARGET_AR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-gcc-ar%g" -e "s%@TARGET_FC@%/bin/false%g" -e "s%@TARGET_STRIP@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-strip%g" -e "s%@TARGET_ARCH@%x86_64%g" -e "s%@TARGET_CPU@%%g" -e "s%@TARGET_ENDIAN@%little%g" -e "s%@TARGET_FCFLAGS@%'-O2', '-g0'%g" -e "s%@TARGET_CFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@TARGET_LDFLAGS@%%g" -e "s%@TARGET_CXXFLAGS@%'-D_LARGEFILE_SOURCE', '-D_LARGEFILE64_SOURCE', '-D_FILE_OFFSET_BITS=64', '-O2', '-g0'%g" -e "s%@BR2_CMAKE@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/cmake%g" -e "s%@PKGCONF_HOST_BINARY@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/pkgconf%g" -e "s%@HOST_DIR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host%g" -e "s%@STAGING_DIR@%/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/x86_64-buildroot-linux-musl/sysroot%g" -e "s%@STATIC@%false%g" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/support/misc/cross-compilation.conf.in > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/etc/meson/cross-compilation.conf
+/usr/bin/sed -i -e '/# GENERIC_SERIAL$/s~^.*#~console::respawn:/sbin/getty -L  console 0 vt100 #~' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/inittab
+/usr/bin/sed -i -e '/^#.*-o remount,rw \/$/s~^#\+~~' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/inittab
+if grep -q CONFIG_ASH=y /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/busybox-1.36.1/.config; then grep -qsE '^/bin/ash$' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells || echo "/bin/ash" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells; fi
+if grep -q CONFIG_HUSH=y /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/busybox-1.36.1/.config; then grep -qsE '^/bin/hush$' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells || echo "/bin/hush" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells; fi
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc
+echo "minsec" > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/hostname
+/usr/bin/sed -i -e '$a \127.0.1.1\tminsec' -e '/^127.0.1.1/d' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/hosts
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc
+echo "Welcome to MinSec Linux" > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/issue
+/usr/bin/sed -i -e s,^root:[^:]*:,root:"`/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/mkpasswd -m "sha-256" "root"`":, /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shadow
+grep -qsE '^/bin/sh$' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells || echo "/bin/sh" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/shells
+if [ -x /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/sbin/swapon -a -x /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/sbin/swapoff ]; then /usr/bin/sed -i -e '/^#.*\/sbin\/swap/s/^#\+[[:blank:]]*//' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/inittab; else /usr/bin/sed -i -e '/^[^#].*\/sbin\/swap/s/^/#/' /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/inittab; fi
+if test -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/modules/`MAKEFLAGS='-j2 --jobserver-auth=fifo:/tmp/GMfifo4902' /usr/bin/make  HOSTCC="/usr/bin/gcc -O2 -isystem /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/include -L/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib -Wl,-rpath,/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib" ARCH=x86_64 INSTALL_MOD_PATH=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target CROSS_COMPILE="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44 --no-print-directory -s kernelrelease 2>/dev/null` && grep -q "CONFIG_MODULES=y" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44/.config; then /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/depmod -a -b /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target `MAKEFLAGS='-j2 --jobserver-auth=fifo:/tmp/GMfifo4902' /usr/bin/make  HOSTCC="/usr/bin/gcc -O2 -isystem /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/include -L/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib -Wl,-rpath,/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/lib" ARCH=x86_64 INSTALL_MOD_PATH=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target CROSS_COMPILE="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-" WERROR=0 REGENERATE_PARSERS=1 DEPMOD=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/depmod INSTALL_MOD_STRIP=1 -C /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/linux-6.1.44 --no-print-directory -s kernelrelease 2>/dev/null`; fi
+printf '%s\n' C en_US locale-archive > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/locales.nopurge
+for dir in /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/locale /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/X11/locale /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/locale; do if [ ! -d $dir ]; then continue; fi; for langdir in $dir/*; do if [ -e "${langdir}" ]; then grep -qx "${langdir##*/}" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/locales.nopurge || rm -rf $langdir; fi done; done
+if [ -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/X11/locale ]; then for lang in C en_US; do if [ -f /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/X11/locale/$lang/XLC_LOCALE ]; then echo "$lang/XLC_LOCALE: $lang"; fi done > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/X11/locale/locale.dir; fi
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/include /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/aclocal \
+	/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/pkgconfig /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/pkgconfig \
+	/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/cmake /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/cmake \
+	/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/rpm /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/doc
+find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/{lib,share}/ -name '*.cmake' -print0 | xargs -0 rm -f
+find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/libexec/ \
+	\( -name '*.a' -o -name '*.la' -o -name '*.prl' \) -print0 | xargs -0 rm -f
+find: ‘/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/libexec/’: No such file or directory
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/gdb
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/bash-completion
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/bash_completion.d
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/zsh
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/man /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/man
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/info /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/info
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/doc /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/doc
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share/gtk-doc
+rmdir /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/share 2>/dev/null || true
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/lib/debug /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/debug
+find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target   -type f \( -perm /111 -o -name '*.so*' \) -not \( -name 'libpthread*.so*' -o -name 'ld-*.so*' -o -name '*.ko' \) -print0 | xargs -0 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-strip --remove-section=.comment --remove-section=.note 2>/dev/null || true
+find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target   \( -name 'ld-*.so*' -o -name 'libpthread*.so*' \) -print0 | xargs -0 -r /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/x86_64-buildroot-linux-musl-strip --remove-section=.comment --remove-section=.note --strip-debug 2>/dev/null || true
+test -f /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/ld.so.conf && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf file"; exit 1; } || true
+test -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc/ld.so.conf.d && \
+	{ echo "ERROR: we shouldn't have a /etc/ld.so.conf.d directory"; exit 1; } || true
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc
+( \
+	echo "NAME=Buildroot"; \
+	echo "VERSION=-ga6e05104"; \
+	echo "ID=buildroot"; \
+	echo "VERSION_ID=2024.02.10"; \
+	echo "PRETTY_NAME=\"Buildroot 2024.02.10\"" \
+) >  /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr/lib/os-release
+ln -sf ../usr/lib/os-release /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/etc
+[7m>>>   Sanitizing RPATH in target tree[27m
+PARALLEL_JOBS=4 \
+	PER_PACKAGE_DIR=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/per-package \
+	/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/support/scripts/fix-rpath target
+[7m>>>   Executing post-build script board/qemu/x86_64/post-build.sh[27m
+touch /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/usr
+[7m>>>   Generating root filesystems common tables[27m
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs
+printf '   \n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_users_table.txt
+printf '   	/bin/busybox                     f 4755 0  0 - - - - -\n\n' > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt
+cat system/device_table.txt >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt
+[7m>>>   Generating filesystem image rootfs.ext2[27m
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2
+rsync -auH --exclude=/THIS_IS_NOT_YOUR_ROOT_FILESYSTEM /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target
+echo '#!/bin/sh' > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+echo "set -e" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+echo "chown -h -R 0:0 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/support/scripts/mkusers /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_users_table.txt /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+echo "/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/makedevs -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target/usr/lib/udev/hwdb.d/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target/etc/udev/hwdb.d/\n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+echo "find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target/run/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+echo "find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target/tmp/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+printf '   \n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+printf '   \n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+printf '   	rm -f /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.ext2\n	/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin/mkfs.ext2 -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target -r 1 -N 0 -m 5 -L "rootfs" -I 256 -O ^64bit /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.ext2 "60M" || { ret=$?; echo "*** Maybe you need to increase the filesystem size (BR2_TARGET_ROOTFS_EXT2_SIZE)" 1>&2; exit $ret; }\n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+chmod a+x /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" FAKEROOTDONTTRYCHOWN=1 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/fakeroot -- /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/fakeroot
+rootdir=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/ext2/target
+table='/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt'
+mke2fs 1.47.0 (5-Feb-2023)
+Creating regular file /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.ext2
+Creating filesystem with 61440 1k blocks and 15360 inodes
+Filesystem UUID: 0454ba87-642a-4de8-accd-1200cbd9f9be
+Superblock backups stored on blocks: 
+	8193, 24577, 40961, 57345
+
+Allocating group tables: 0/8   done                            
+Writing inode tables: 0/8   done                            
+Copying files into the device: done
+Writing superblocks and filesystem accounting information: 0/8   done
+
+[7m>>>   Generating filesystem image rootfs.tar[27m
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images
+rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar
+mkdir -p /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar
+rsync -auH --exclude=/THIS_IS_NOT_YOUR_ROOT_FILESYSTEM /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/target/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target
+echo '#!/bin/sh' > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+echo "set -e" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+echo "chown -h -R 0:0 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/support/scripts/mkusers /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_users_table.txt /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+echo "/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/makedevs -d /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+printf '   	rm -rf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target/usr/lib/udev/hwdb.d/ /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target/etc/udev/hwdb.d/\n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+echo "find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target/run/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+echo "find /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target/tmp/ -mindepth 1 -prune -print0 | xargs -0r rm -rf --" >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+printf '   \n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+printf '   \n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+printf '   	(cd /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target; find -print0 | LC_ALL=C sort -z | /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/tar  --pax-option=exthdr.name=%%d/PaxHeaders/%%f,atime:=0,ctime:=0 -cf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.tar --null --xattrs-include='\''*'\'' --no-recursion -T - --numeric-owner)\n' >> /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+chmod a+x /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" FAKEROOTDONTTRYCHOWN=1 /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin/fakeroot -- /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/fakeroot
+rootdir=/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/tar/target
+table='/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/build/buildroot-fs/full_devices_table.txt'
+PATH="/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/bin:/root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/sbin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games" gzip -9 -c -n /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.tar > /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/images/rootfs.tar.gz
+ln -snf /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/host/x86_64-buildroot-linux-musl/sysroot /root/final-year-project/minsec-linux/buildroot/buildroot-2024.02.10/output/staging
+[7m>>>   Executing post-image script board/qemu/post-image.sh[27m
